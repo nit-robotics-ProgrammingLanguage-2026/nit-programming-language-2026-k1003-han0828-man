@@ -35,6 +35,7 @@ Student data[18] = {
 
     int max = -1;
     int maxno = 0;
+    
     for (int i = a; i < b; i++)
     {
         if (data[i].e >= max)
@@ -43,6 +44,6 @@ Student data[18] = {
             maxno = i;
         }
     }
-    printf("%d", data[maxno].id);
+    printf("%d\n", data[maxno].id);
     return 0;
 }
